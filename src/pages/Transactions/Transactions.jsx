@@ -219,7 +219,7 @@ const Transactions = () => {
         </div>
 
         <form onSubmit={handleIssue} className="space-y-5">
-          <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+          <div className="grid grid-cols-1 gap-5 md:grid-cols-2 form-grid-2col">
             {/* Book Selector */}
             <div>
               <label
@@ -368,8 +368,8 @@ const Transactions = () => {
             No transactions matching the selected criteria.
           </div>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
+          <div className="overflow-x-auto responsive-table-container">
+            <table className="w-full text-left text-sm responsive-table">
               <thead className="bg-slate-100/80 text-[11px] font-bold uppercase tracking-wider text-slate-700 border-b border-slate-200/90 dark:bg-slate-800/50 dark:text-slate-300 dark:border-slate-800">
                 <tr>
                   <th className="px-6 py-4">Transaction ID</th>

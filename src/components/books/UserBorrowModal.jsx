@@ -238,7 +238,7 @@ const UserBorrowModal = ({ book, isOpen, onClose, onOpenMyBooks }) => {
         if (e.target === e.currentTarget) handleClose();
       }}
     >
-      <div className="relative w-full max-w-2xl overflow-hidden rounded-3xl border border-slate-300/90 bg-white p-1 shadow-2xl backdrop-blur-xl transition-all duration-300 dark:border-indigo-500/30 dark:bg-slate-900 sm:p-2 max-h-[92vh] flex flex-col">
+      <div className="relative w-full max-w-2xl overflow-hidden rounded-3xl border border-slate-300/90 bg-white p-1 shadow-2xl backdrop-blur-xl transition-all duration-300 dark:border-indigo-500/30 dark:bg-slate-900 sm:p-2 max-h-[92vh] flex flex-col modal-dialog-responsive">
         {/* Top Accent Line */}
         <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-indigo-500 via-cyan-400 to-indigo-600" />
 
@@ -271,7 +271,7 @@ const UserBorrowModal = ({ book, isOpen, onClose, onOpenMyBooks }) => {
               </div>
 
               {/* Realistic Digital Library Borrow Receipt Slip */}
-              <div className="relative overflow-hidden rounded-2xl border-2 border-dashed border-indigo-300 bg-gradient-to-b from-indigo-50/60 via-white to-indigo-50/40 p-5 sm:p-6 shadow-sm dark:border-indigo-800/80 dark:from-slate-800/80 dark:via-slate-900 dark:to-slate-800/60">
+              <div className="relative overflow-hidden rounded-2xl border-2 border-dashed border-indigo-300 bg-gradient-to-b from-indigo-50/60 via-white to-indigo-50/40 p-4 sm:p-6 shadow-sm dark:border-indigo-800/80 dark:from-slate-800/80 dark:via-slate-900 dark:to-slate-800/60 receipt-slip-container">
                 {/* Official Library Seal */}
                 <div className="flex items-center justify-between border-b border-indigo-200/80 pb-4 dark:border-indigo-900/50">
                   <div className="flex items-center gap-2.5">
@@ -344,7 +344,7 @@ const UserBorrowModal = ({ book, isOpen, onClose, onOpenMyBooks }) => {
                 </div>
 
                 {/* Simulated Barcode */}
-                <div className="mt-5 border-t border-indigo-200/80 pt-4 text-center dark:border-slate-800">
+                <div className="mt-5 border-t border-indigo-200/80 pt-4 text-center dark:border-slate-800 receipt-slip-barcode">
                   <div className="mx-auto flex h-8 w-48 items-center justify-between px-2 bg-slate-900 rounded-sm">
                     {[3, 1, 4, 1, 5, 2, 4, 1, 3, 2, 5, 1, 2, 4, 2, 3, 1, 4].map((w, idx) => (
                       <span
@@ -361,7 +361,7 @@ const UserBorrowModal = ({ book, isOpen, onClose, onOpenMyBooks }) => {
               </div>
 
               {/* Action Buttons on Receipt */}
-              <div className="flex flex-col sm:flex-row items-center gap-3">
+              <div className="flex flex-col sm:flex-row items-center gap-2.5 sm:gap-3 modal-action-buttons">
                 <button
                   type="button"
                   onClick={() => window.print()}
@@ -592,7 +592,7 @@ const UserBorrowModal = ({ book, isOpen, onClose, onOpenMyBooks }) => {
                     </div>
                   ) : (
                     /* Admin Quick Registration Form */
-                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 rounded-2xl border border-slate-200/90 bg-white p-4 dark:border-slate-800 dark:bg-slate-800/40">
+                    <div className="grid grid-cols-1 sm:grid-cols-2 gap-3 rounded-2xl border border-slate-200/90 bg-white p-4 dark:border-slate-800 dark:bg-slate-800/40 form-grid-2col">
                       <div>
                         <label className="text-[11px] font-bold text-slate-700 dark:text-slate-300">
                           Full Name *
@@ -656,7 +656,7 @@ const UserBorrowModal = ({ book, isOpen, onClose, onOpenMyBooks }) => {
                 <label className="text-xs font-bold uppercase tracking-wider text-slate-700 dark:text-slate-300">
                   Step 2: Choose Loan Period & Return Due Date
                 </label>
-                <div className="grid grid-cols-3 gap-2.5">
+                <div className="grid grid-cols-1 sm:grid-cols-3 gap-2.5 loan-periods-grid">
                   {LOAN_PERIODS.map((period) => (
                     <button
                       key={period.days}
@@ -711,7 +711,7 @@ const UserBorrowModal = ({ book, isOpen, onClose, onOpenMyBooks }) => {
               </div>
 
               {/* Submit Buttons */}
-              <div className="flex items-center justify-end gap-3 pt-3 border-t border-slate-100 dark:border-slate-800">
+              <div className="flex flex-wrap items-center justify-end gap-2.5 sm:gap-3 pt-3 border-t border-slate-100 dark:border-slate-800 modal-action-buttons">
                 <button
                   type="button"
                   onClick={handleClose}

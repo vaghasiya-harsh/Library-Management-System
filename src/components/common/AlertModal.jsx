@@ -71,7 +71,7 @@ const AlertModal = ({
         aria-modal="true"
         aria-labelledby="alert-modal-title"
         aria-describedby="alert-modal-message"
-        className="w-full max-w-md overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-6 text-slate-900 shadow-2xl dark:border-slate-800 dark:bg-slate-900 dark:text-white"
+        className="w-full max-w-md overflow-hidden rounded-3xl border border-slate-200/80 bg-white p-6 text-slate-900 shadow-2xl dark:border-slate-800 dark:bg-slate-900 dark:text-white modal-dialog-responsive"
       >
         <div className="flex items-start gap-4">
           <div
@@ -97,7 +97,7 @@ const AlertModal = ({
           </div>
         </div>
 
-        <div className="mt-6 flex justify-end gap-2.5 pt-4 border-t border-slate-100 dark:border-slate-800">
+        <div className="mt-6 flex flex-wrap items-center justify-end gap-2.5 pt-4 border-t border-slate-100 dark:border-slate-800 modal-action-buttons">
           {showCancel && (
             <button
               type="button"

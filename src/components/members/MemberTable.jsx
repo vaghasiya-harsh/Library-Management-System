@@ -20,8 +20,8 @@ const MemberTable = ({ members, onDelete }) => {
 
   return (
     <div className="overflow-hidden rounded-3xl border border-slate-200/90 bg-white shadow-sm shadow-slate-900/5 dark:border-slate-800 dark:bg-slate-900/90">
-      <div className="overflow-x-auto">
-        <table className="w-full text-left text-sm">
+      <div className="overflow-x-auto responsive-table-container">
+        <table className="w-full text-left text-sm responsive-table">
           <thead className="bg-slate-100/80 text-[11px] font-bold uppercase tracking-wider text-slate-700 border-b border-slate-200/90 dark:bg-slate-800/50 dark:text-slate-300 dark:border-slate-800">
             <tr>
               <th className="px-6 py-4">Member</th>

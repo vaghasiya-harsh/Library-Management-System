@@ -55,14 +55,14 @@ const FeaturedBooksSpotlight = ({ books = [], featuredBooks, onQuickView, onBorr
         </div>
 
         {/* Big Spotlight Card */}
-        <div className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 p-6 sm:p-10 text-white shadow-2xl transition-all duration-500">
+        <div className="relative overflow-hidden rounded-3xl border border-slate-200/80 bg-gradient-to-br from-indigo-950 via-slate-900 to-slate-950 p-6 sm:p-10 text-white shadow-2xl transition-all duration-500 spotlight-card">
           {/* Dynamic Ambient Glow with Aurora Drift */}
           <div className="pointer-events-none absolute -top-24 -right-24 h-80 w-80 rounded-full bg-cyan-500/25 blur-3xl animate-aurora-drift" />
           <div className="pointer-events-none absolute -bottom-24 -left-24 h-80 w-80 rounded-full bg-indigo-500/25 blur-3xl animate-pulse-glow" />
 
-          <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center">
+          <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-8 items-center spotlight-grid">
             {/* Spotlight Book Cover with 3D Floating Hardcover Look */}
-            <div className="md:col-span-4 flex justify-center">
+            <div className="md:col-span-4 flex justify-center spotlight-cover-col">
               <div className="animate-float-slow relative aspect-3/4 w-full max-w-[270px] overflow-hidden rounded-2xl shadow-2xl shadow-black/80 transition-transform duration-500 hover:scale-105 border-2 border-white/15 card-sheen">
                 <BookCoverImage book={currentBook} alt={currentBook.title} />
 
@@ -95,7 +95,7 @@ const FeaturedBooksSpotlight = ({ books = [], featuredBooks, onQuickView, onBorr
                   </span>
                 </div>
 
-                <h3 className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight text-white font-display">
+                <h3 className="mt-4 text-3xl sm:text-4xl font-extrabold tracking-tight text-white font-display spotlight-title">
                   {currentBook.title}
                 </h3>
 
@@ -132,11 +132,11 @@ const FeaturedBooksSpotlight = ({ books = [], featuredBooks, onQuickView, onBorr
               </div>
 
               {/* Action Buttons */}
-              <div className="flex flex-wrap items-center gap-3 pt-2 border-t border-white/10">
+              <div className="flex flex-wrap items-center gap-2.5 sm:gap-3 pt-2 border-t border-white/10 modal-action-buttons">
                 <button
                   type="button"
                   onClick={() => onQuickView(currentBook)}
-                  className="flex items-center gap-2 rounded-xl bg-white px-5 py-3 text-xs font-bold text-slate-900 shadow-lg shadow-white/10 transition-all duration-200 hover:bg-slate-100 hover:scale-105 active:scale-95"
+                  className="flex items-center justify-center gap-2 rounded-xl bg-white px-4 sm:px-5 py-3 text-xs font-bold text-slate-900 shadow-lg shadow-white/10 transition-all duration-200 hover:bg-slate-100 hover:scale-105 active:scale-95"
                 >
                   <Eye className="h-4 w-4 text-indigo-600" />
                   <span>Quick Preview</span>
@@ -146,7 +146,7 @@ const FeaturedBooksSpotlight = ({ books = [], featuredBooks, onQuickView, onBorr
                   type="button"
                   disabled={!isAvailable}
                   onClick={() => onBorrow?.(currentBook)}
-                  className={`flex items-center gap-2 rounded-xl px-5 py-3 text-xs font-bold transition-all duration-200 active:scale-95 ${
+                  className={`flex items-center justify-center gap-2 rounded-xl px-4 sm:px-5 py-3 text-xs font-bold transition-all duration-200 active:scale-95 ${
                     isAvailable
                       ? "bg-gradient-to-r from-emerald-600 to-teal-600 text-white shadow-lg shadow-emerald-500/20 hover:scale-105 hover:opacity-95"
                       : "bg-slate-800 text-slate-500 cursor-not-allowed border border-slate-700"
@@ -158,7 +158,7 @@ const FeaturedBooksSpotlight = ({ books = [], featuredBooks, onQuickView, onBorr
 
                 <Link
                   to={`/books/${currentBook.id}`}
-                  className="flex items-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 px-5 py-3 text-xs font-bold text-white transition-all duration-200 hover:scale-105 active:scale-95"
+                  className="flex items-center justify-center gap-2 rounded-xl bg-white/10 hover:bg-white/15 border border-white/20 px-4 sm:px-5 py-3 text-xs font-bold text-white transition-all duration-200 hover:scale-105 active:scale-95"
                 >
                   <span>View Details</span>
                   <ArrowRight className="h-4 w-4" />

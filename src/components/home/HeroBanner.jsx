@@ -28,7 +28,7 @@ const HeroBanner = ({
         </div>
 
         {/* Main Headline */}
-        <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl dark:text-white font-display">
+        <h1 className="mt-5 text-4xl font-extrabold tracking-tight text-slate-900 sm:text-5xl lg:text-6xl dark:text-white font-display hero-headline">
           Discover, Borrow & Expand <br className="hidden sm:inline" />
           <span className="bg-gradient-to-r from-indigo-600 via-indigo-500 to-cyan-500 bg-clip-text text-transparent dark:from-indigo-400 dark:via-cyan-300 dark:to-cyan-400">
             Your Reading World
@@ -43,23 +43,23 @@ const HeroBanner = ({
 
         {/* Interactive Search Bar in Hero */}
         <div className="mx-auto mt-8 max-w-3xl">
-          <div className="relative flex flex-col sm:flex-row items-center rounded-2xl border border-slate-300/90 bg-white p-2 shadow-xl shadow-slate-900/5 backdrop-blur-md transition-all focus-within:border-indigo-500 focus-within:shadow-2xl focus-within:shadow-indigo-500/10 focus-within:ring-4 focus-within:ring-indigo-100 dark:border-slate-800 dark:bg-slate-900/90 dark:shadow-none dark:focus-within:border-cyan-500/60 dark:focus-within:ring-indigo-950/60">
+          <div className="relative flex flex-col sm:flex-row items-center rounded-2xl border border-slate-300/90 bg-white p-2 shadow-xl shadow-slate-900/5 backdrop-blur-md transition-all focus-within:border-indigo-500 focus-within:shadow-2xl focus-within:shadow-indigo-500/10 focus-within:ring-4 focus-within:ring-indigo-100 dark:border-slate-800 dark:bg-slate-900/90 dark:shadow-none dark:focus-within:border-cyan-500/60 dark:focus-within:ring-indigo-950/60 hero-search-container">
             {/* Search Input */}
-            <div className="flex flex-1 items-center gap-3 px-3 py-2 w-full">
-              <Search className="h-5 w-5 text-indigo-500/80 dark:text-cyan-400/80" />
+            <div className="flex flex-1 items-center gap-3 px-3 py-2 w-full hero-search-input-col">
+              <Search className="h-5 w-5 text-indigo-500/80 dark:text-cyan-400/80 shrink-0" />
               <input
                 ref={searchInputRef}
                 type="text"
                 value={searchQuery}
                 onChange={(e) => onSearchChange(e.target.value)}
-                placeholder="Search by book title, author, or ISBN (e.g. Gatsby, Orwell, AI)..."
+                placeholder="Search by title, author, or ISBN..."
                 className="w-full bg-transparent text-sm font-medium text-slate-900 placeholder:text-slate-400 focus:outline-none dark:text-white"
               />
               {searchQuery && (
                 <button
                   type="button"
                   onClick={() => onSearchChange("")}
-                  className="rounded-lg bg-slate-100 px-2 py-1 text-xs font-semibold text-slate-600 hover:bg-rose-50 hover:text-rose-600 transition dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-rose-950/40 dark:hover:text-rose-300"
+                  className="rounded-lg bg-slate-100 px-2 py-1 text-xs font-semibold text-slate-600 hover:bg-rose-50 hover:text-rose-600 transition dark:bg-slate-800 dark:text-slate-400 dark:hover:bg-rose-950/40 dark:hover:text-rose-300 shrink-0"
                 >
                   Clear
                 </button>
@@ -67,7 +67,7 @@ const HeroBanner = ({
             </div>
 
             {/* Category Select Dropdown */}
-            <div className="w-full sm:w-auto border-t sm:border-t-0 sm:border-l border-slate-300/80 px-3 py-2 dark:border-slate-800">
+            <div className="w-full sm:w-auto border-t sm:border-t-0 sm:border-l border-slate-300/80 px-3 py-2 dark:border-slate-800 hero-search-category-col">
               <select
                 value={selectedCategory}
                 onChange={(e) => onSelectCategory(e.target.value)}
@@ -85,7 +85,7 @@ const HeroBanner = ({
             {/* Jump Button */}
             <a
               href="#explore-books"
-              className="mt-2 sm:mt-0 flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 px-5 py-3 text-xs font-bold text-white shadow-md shadow-indigo-500/25 transition-all duration-300 hover:scale-105 hover:opacity-95 hover:shadow-lg active:scale-95"
+              className="mt-2 sm:mt-0 flex w-full sm:w-auto items-center justify-center gap-2 rounded-xl bg-gradient-to-r from-indigo-600 to-cyan-600 px-5 py-3 text-xs font-bold text-white shadow-md shadow-indigo-500/25 transition-all duration-300 hover:scale-105 hover:opacity-95 hover:shadow-lg active:scale-95 hero-search-btn shrink-0"
             >
               <span>Explore</span>
               <ArrowRight className="h-3.5 w-3.5 transition-transform group-hover:translate-x-1" />
@@ -116,62 +116,62 @@ const HeroBanner = ({
         </div>
 
         {/* Live Library Metric Counters - Elevated Interactive Sheen Cards */}
-        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 max-w-4xl mx-auto">
-          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 shadow-xs dark:bg-indigo-950/60 dark:text-indigo-400 beacon-indigo">
-              <Library className="h-5 w-5" />
+        <div className="mt-12 grid grid-cols-2 gap-4 sm:grid-cols-4 max-w-4xl mx-auto hero-metrics-grid">
+          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70 hero-metric-card">
+            <div className="mx-auto flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-2xl bg-indigo-50 text-indigo-600 shadow-xs dark:bg-indigo-950/60 dark:text-indigo-400 beacon-indigo">
+              <Library className="h-4.5 w-4.5 sm:h-5 sm:w-5" />
             </div>
-            <p className="mt-3 text-3xl font-extrabold text-slate-900 dark:text-white font-display">
+            <p className="mt-2.5 sm:mt-3 text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white font-display hero-metric-value">
               {totalBooks}
             </p>
             <div className="mt-1 flex items-center justify-center gap-1.5">
               <span className="h-1.5 w-1.5 rounded-full bg-indigo-500 animate-ping" />
-              <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">
+              <p className="text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400 hero-metric-label">
                 Book Titles
               </p>
             </div>
           </div>
 
-          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600 shadow-xs dark:bg-emerald-950/60 dark:text-emerald-400 beacon-emerald">
-              <BookCheck className="h-5 w-5" />
+          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70 hero-metric-card">
+            <div className="mx-auto flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-2xl bg-emerald-50 text-emerald-600 shadow-xs dark:bg-emerald-950/60 dark:text-emerald-400 beacon-emerald">
+              <BookCheck className="h-4.5 w-4.5 sm:h-5 sm:w-5" />
             </div>
-            <p className="mt-3 text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 font-display">
+            <p className="mt-2.5 sm:mt-3 text-2xl sm:text-3xl font-extrabold text-emerald-600 dark:text-emerald-400 font-display hero-metric-value">
               {availableCopies}
             </p>
             <div className="mt-1 flex items-center justify-center gap-1.5">
               <span className="h-1.5 w-1.5 rounded-full bg-emerald-500 beacon-emerald animate-pulse" />
-              <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">
+              <p className="text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400 hero-metric-label">
                 Available Copies
               </p>
             </div>
           </div>
 
-          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600 shadow-xs dark:bg-cyan-950/60 dark:text-cyan-400 beacon-cyan">
-              <Users className="h-5 w-5" />
+          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70 hero-metric-card">
+            <div className="mx-auto flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-2xl bg-cyan-50 text-cyan-600 shadow-xs dark:bg-cyan-950/60 dark:text-cyan-400 beacon-cyan">
+              <Users className="h-4.5 w-4.5 sm:h-5 sm:w-5" />
             </div>
-            <p className="mt-3 text-3xl font-extrabold text-slate-900 dark:text-white font-display">
+            <p className="mt-2.5 sm:mt-3 text-2xl sm:text-3xl font-extrabold text-slate-900 dark:text-white font-display hero-metric-value">
               {totalMembers}
             </p>
             <div className="mt-1 flex items-center justify-center gap-1.5">
               <span className="h-1.5 w-1.5 rounded-full bg-cyan-500 animate-pulse" />
-              <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">
+              <p className="text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400 hero-metric-label">
                 Registered Members
               </p>
             </div>
           </div>
 
-          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70">
-            <div className="mx-auto flex h-11 w-11 items-center justify-center rounded-2xl bg-purple-50 text-purple-600 shadow-xs dark:bg-purple-950/60 dark:text-purple-400">
-              <Sparkles className="h-5 w-5" />
+          <div className="interactive-card card-sheen rounded-3xl border border-slate-200/90 bg-white p-4 sm:p-5 shadow-sm shadow-slate-900/5 backdrop-blur-md dark:border-slate-800 dark:bg-slate-900/70 hero-metric-card">
+            <div className="mx-auto flex h-10 w-10 sm:h-11 sm:w-11 items-center justify-center rounded-2xl bg-purple-50 text-purple-600 shadow-xs dark:bg-purple-950/60 dark:text-purple-400">
+              <Sparkles className="h-4.5 w-4.5 sm:h-5 sm:w-5" />
             </div>
-            <p className="mt-3 text-3xl font-extrabold text-indigo-600 dark:text-indigo-400 font-display">
+            <p className="mt-2.5 sm:mt-3 text-2xl sm:text-3xl font-extrabold text-indigo-600 dark:text-indigo-400 font-display hero-metric-value">
               {issuedCount}
             </p>
             <div className="mt-1 flex items-center justify-center gap-1.5">
               <span className="h-1.5 w-1.5 rounded-full bg-purple-500 animate-pulse" />
-              <p className="text-xs font-semibold text-slate-600 dark:text-slate-400">
+              <p className="text-[11px] sm:text-xs font-semibold text-slate-600 dark:text-slate-400 hero-metric-label">
                 Active Circulations
               </p>
             </div>

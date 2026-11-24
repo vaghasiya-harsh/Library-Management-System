@@ -104,7 +104,7 @@ const Members = () => {
       </div>
 
       {/* Metrics Strip */}
-      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4">
+      <div className="grid grid-cols-1 sm:grid-cols-3 gap-4 hero-metrics-grid">
         <div className="interactive-card card-sheen rounded-2xl border border-slate-200/90 bg-white p-5 shadow-sm shadow-slate-900/5 dark:border-slate-800 dark:bg-slate-900/90">
           <span className="text-xs font-bold text-slate-600 dark:text-slate-400">Total Registered</span>
           <p className="mt-2 text-3xl font-black text-slate-900 dark:text-white font-display">{members.length}</p>

@@ -162,7 +162,7 @@ const Books = () => {
       </div>
 
       {/* Mini Stats Summary Bar */}
-      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4">
+      <div className="grid grid-cols-2 gap-3 sm:grid-cols-4 hero-metrics-grid">
         <div className="interactive-card card-sheen rounded-2xl border border-slate-200/90 bg-white p-4 shadow-sm shadow-slate-900/5 dark:border-slate-800 dark:bg-slate-900/90">
           <span className="text-xs font-bold text-slate-600 dark:text-slate-400">Total Titles</span>
           <p className="mt-1 text-2xl font-black text-slate-900 dark:text-white font-display">{books.length}</p>
@@ -299,7 +299,7 @@ const Books = () => {
           onQuickView={(b) => setQuickViewBook(b)}
         />
       ) : (
-        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+        <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 catalog-books-grid">
           {paginatedBooks.map((book) => (
             <BookCard
               key={book.id}

@@ -94,7 +94,7 @@ const BookDetails = () => {
           <span>Back to Catalog</span>
         </button>
 
-        <div className="flex items-center gap-2.5">
+        <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
           {/* Reader Borrow CTA */}
           <button
             type="button"
@@ -139,7 +139,7 @@ const BookDetails = () => {
         <div className="pointer-events-none absolute -top-24 -left-24 h-64 w-64 rounded-full bg-indigo-500/10 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 -right-24 h-64 w-64 rounded-full bg-cyan-500/10 blur-3xl" />
 
-        <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-8 p-6 sm:p-10">
+        <div className="relative z-10 grid grid-cols-1 md:grid-cols-12 gap-8 p-5 sm:p-8 md:p-10 book-details-grid">
           {/* Cover & Quick Availability Column */}
           <div className="md:col-span-4 flex flex-col items-center">
             <div className="relative aspect-3/4 w-full max-w-[280px] overflow-hidden rounded-2xl shadow-2xl border border-slate-200/90 dark:border-slate-800">
@@ -448,7 +448,7 @@ const BookDetails = () => {
             </span>
           </Link>
 
-          <div className="flex items-center gap-2.5">
+          <div className="flex flex-wrap items-center gap-2 sm:gap-2.5">
             <Link
               to="/"
               className="text-xs font-bold text-slate-700 hover:text-indigo-600 dark:text-slate-300 dark:hover:text-cyan-400 hidden sm:inline-block px-3 py-1.5"

@@ -17,10 +17,10 @@ const Layout = () => {
     >
       <Sidebar isOpen={sidebarOpen} onClose={() => setSidebarOpen(false)} />
 
-      <div className="min-h-screen transition-all duration-300 lg:ml-68">
+      <div className="min-h-screen transition-all duration-300 lg:ml-68 admin-layout-main">
         <Header onMenuClick={() => setSidebarOpen(true)} />
 
-        <main className="min-h-[calc(100vh-4.5rem)] p-4 sm:p-6 lg:p-8">
+        <main className="min-h-[calc(100vh-4.5rem)] p-3 sm:p-6 lg:p-8">
           <Outlet />
         </main>
       </div>

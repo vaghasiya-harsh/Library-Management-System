@@ -158,7 +158,7 @@ const MyBorrowedBooksModal = ({ isOpen, onClose, initialMemberId, onBorrowMore }
         if (e.target === e.currentTarget) handleClose();
       }}
     >
-      <div className="relative w-full max-w-3xl overflow-hidden rounded-3xl border border-slate-300/90 bg-white p-1 shadow-2xl backdrop-blur-xl transition-all duration-300 dark:border-indigo-500/30 dark:bg-slate-900 sm:p-2 max-h-[92vh] flex flex-col">
+      <div className="relative w-full max-w-3xl overflow-hidden rounded-3xl border border-slate-300/90 bg-white p-1 shadow-2xl backdrop-blur-xl transition-all duration-300 dark:border-indigo-500/30 dark:bg-slate-900 sm:p-2 max-h-[92vh] flex flex-col modal-dialog-responsive">
         {/* Top Accent Gradient */}
         <div className="absolute top-0 left-0 right-0 h-1 bg-gradient-to-r from-cyan-500 via-indigo-500 to-cyan-500" />
 

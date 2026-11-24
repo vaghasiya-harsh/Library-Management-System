@@ -515,3 +515,459 @@ html.dark .interactive-card:hover {
   animation: shimmer 2.5s infinite;
   content: '';
 }
+
+/* ==========================================================================
+   DYNAMIC RESPONSIVE DESIGN SYSTEM
+   Exact Specified Breakpoints:
+   1. @media only screen and (max-width: 1367px)
+   2. @media only screen and (max-width: 1290px)
+   3. @media only screen and (max-width: 1199px)
+   4. @media only screen and (max-width: 991px)
+   5. @media only screen and (max-width: 767px)
+   6. @media only screen and (max-width: 568px)
+   7. @media only screen and (max-width: 380px)
+   ========================================================================== */
+
+/* Universal Responsive Base Utility Classes */
+.responsive-table-container {
+  overflow-x: auto;
+  -webkit-overflow-scrolling: touch;
+  width: 100%;
+}
+
+.responsive-table {
+  min-width: 680px;
+  width: 100%;
+}
+
+.touch-target {
+  min-height: 44px;
+  min-width: 44px;
+}
+
+/* --------------------------------------------------------------------------
+   1. Breakpoint: <= 1367px
+   Standard 1366x768 screens, MacBook Air, Dell XPS, ThinkPad
+   -------------------------------------------------------------------------- */
+@media only screen and (max-width: 1367px) {
+  /* Dashboard 5-stat metrics grid: reflow to 3 columns */
+  .dashboard-metrics-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  /* Quick Books Showcase: reflow to 4 or 5 columns */
+  .dashboard-showcase-grid {
+    grid-template-columns: repeat(4, minmax(0, 1fr)) !important;
+  }
+
+  /* Keep container comfortable */
+  .home-floating-nav {
+    max-width: 94% !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   2. Breakpoint: <= 1290px
+   Medium Laptops & Compact Desktops
+   -------------------------------------------------------------------------- */
+@media only screen and (max-width: 1290px) {
+  /* Navbar links spacing tightened so they never push action buttons */
+  .home-nav-links {
+    gap: 1rem !important;
+    font-size: 0.8125rem !important;
+  }
+
+  /* Hero headline proportioned */
+  .hero-headline {
+    font-size: 3rem !important;
+    line-height: 1.15 !important;
+  }
+
+  /* Spotlight grid padding adjusted */
+  .spotlight-card {
+    padding: 2rem !important;
+  }
+
+  /* Books catalog grid: ensure cards have room */
+  .catalog-books-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 1.25rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   3. Breakpoint: <= 1199px
+   Large Tablets in Landscape & Ultraportable Laptops
+   -------------------------------------------------------------------------- */
+@media only screen and (max-width: 1199px) {
+  /* Collapse desktop nav links into mobile drawer menu */
+  .home-nav-links {
+    display: none !important;
+  }
+
+  /* Show mobile hamburger toggle */
+  .home-mobile-menu-btn {
+    display: flex !important;
+  }
+
+  /* Books catalog grid: clean 3 columns */
+  .catalog-books-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+    gap: 1.25rem !important;
+  }
+
+  /* Dashboard analytics charts 3-col reflow to 2 cols */
+  .dashboard-charts-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  /* Spotlight book title */
+  .spotlight-title {
+    font-size: 2.25rem !important;
+    line-height: 1.2 !important;
+  }
+
+  /* Modals max width */
+  .modal-dialog-responsive {
+    max-width: 92vw !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   4. Breakpoint: <= 991px
+   Tablets (iPad portrait/landscape, Android tablets)
+   -------------------------------------------------------------------------- */
+@media only screen and (max-width: 991px) {
+  /* Admin sidebar: off-canvas drawer mode */
+  .admin-layout-main {
+    margin-left: 0 !important;
+  }
+
+  .admin-sidebar {
+    transform: translateX(-100%) !important;
+  }
+
+  .admin-sidebar.sidebar-open {
+    transform: translateX(0) !important;
+  }
+
+  .admin-header-menu-btn {
+    display: flex !important;
+  }
+
+  /* Spotlight card: stack cover on top, content below */
+  .spotlight-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+
+  .spotlight-cover-col {
+    max-width: 250px !important;
+    margin-left: auto !important;
+    margin-right: auto !important;
+  }
+
+  /* Books catalog grid: 2 columns */
+  .catalog-books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 1.25rem !important;
+  }
+
+  /* Dashboard metrics: 2 columns */
+  .dashboard-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+  }
+
+  /* Dashboard charts: 1 column */
+  .dashboard-charts-grid {
+    grid-template-columns: 1fr !important;
+  }
+
+  /* Dashboard showcase: 3 columns */
+  .dashboard-showcase-grid {
+    grid-template-columns: repeat(3, minmax(0, 1fr)) !important;
+  }
+
+  /* Modals: stack columns vertically and add scrollable body */
+  .modal-dialog-responsive {
+    max-width: 94vw !important;
+    max-height: 88vh !important;
+    overflow-y: auto !important;
+  }
+
+  .modal-grid-responsive {
+    grid-template-columns: 1fr !important;
+    gap: 1.5rem !important;
+  }
+
+  /* Book Details page: stack columns */
+  .book-details-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   5. Breakpoint: <= 767px
+   Phablets, Large Phones, Landscape Mode Phones
+   -------------------------------------------------------------------------- */
+@media only screen and (max-width: 767px) {
+  /* Hero Banner search bar: cleanly stack into column */
+  .hero-search-container {
+    flex-direction: column !important;
+    padding: 0.75rem !important;
+    gap: 0.625rem !important;
+    border-radius: 1.25rem !important;
+  }
+
+  .hero-search-input-col {
+    width: 100% !important;
+    padding: 0.25rem 0.5rem !important;
+  }
+
+  .hero-search-category-col {
+    width: 100% !important;
+    border-top: 1px solid var(--app-border) !important;
+    border-left: none !important;
+    padding: 0.625rem 0.5rem !important;
+  }
+
+  .hero-search-btn {
+    width: 100% !important;
+    margin-top: 0.25rem !important;
+    justify-content: center !important;
+    height: 2.75rem !important;
+  }
+
+  /* Hero Headline */
+  .hero-headline {
+    font-size: 2.25rem !important;
+    line-height: 1.18 !important;
+  }
+
+  /* Hero Metric Cards (4 cards): 2x2 grid */
+  .hero-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.75rem !important;
+    margin-top: 2rem !important;
+  }
+
+  .hero-metric-card {
+    padding: 1rem !important;
+    border-radius: 1.25rem !important;
+  }
+
+  .hero-metric-value {
+    font-size: 1.75rem !important;
+  }
+
+  /* Dashboard Top Welcome Banner */
+  .dashboard-welcome-banner {
+    flex-direction: column !important;
+    align-items: flex-start !important;
+    gap: 1.25rem !important;
+    padding: 1.25rem !important;
+    border-radius: 1.25rem !important;
+  }
+
+  .dashboard-quick-actions {
+    width: 100% !important;
+    display: flex !important;
+    flex-wrap: wrap !important;
+    gap: 0.5rem !important;
+  }
+
+  .dashboard-quick-actions a,
+  .dashboard-quick-actions button {
+    flex: 1 1 auto !important;
+    min-height: 2.5rem !important;
+    justify-content: center !important;
+  }
+
+  /* Filter bar controls in Home */
+  .catalog-filter-controls {
+    flex-direction: column !important;
+    align-items: stretch !important;
+    gap: 0.875rem !important;
+  }
+
+  .catalog-sort-wrapper {
+    margin-left: 0 !important;
+    width: 100% !important;
+    justify-content: space-between !important;
+  }
+
+  /* Footer 4-col reflow to 2-col or 1-col */
+  .footer-grid {
+    grid-template-columns: 1fr !important;
+    gap: 2rem !important;
+  }
+
+  /* Modals action buttons stack */
+  .modal-action-buttons {
+    flex-direction: column-reverse !important;
+    width: 100% !important;
+    gap: 0.5rem !important;
+  }
+
+  .modal-action-buttons button,
+  .modal-action-buttons a {
+    width: 100% !important;
+    justify-content: center !important;
+    min-height: 2.75rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   6. Breakpoint: <= 568px
+   Standard Smartphones (iPhone, Samsung Galaxy, Pixel)
+   -------------------------------------------------------------------------- */
+@media only screen and (max-width: 568px) {
+  /* Floating Top Navbar: compact height & padding */
+  .home-floating-header {
+    top: 0.375rem !important;
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+
+  .home-floating-nav {
+    border-radius: 1.25rem !important;
+  }
+
+  .home-floating-nav-inner {
+    height: 3.5rem !important;
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+  }
+
+  .home-brand-logo-text {
+    font-size: 1.05rem !important;
+  }
+
+  /* Compact User Profile Pill */
+  .user-profile-name-text {
+    display: none !important;
+  }
+
+  .user-profile-role-badge {
+    display: none !important;
+  }
+
+  /* Form grids: force single column */
+  .form-grid-2col {
+    grid-template-columns: 1fr !important;
+    gap: 0.875rem !important;
+  }
+
+  /* Loan Periods 3-button selector: stack vertically */
+  .loan-periods-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.5rem !important;
+  }
+
+  /* Book receipt barcode slip in UserBorrowModal */
+  .receipt-slip-container {
+    padding: 1rem !important;
+  }
+
+  .receipt-slip-barcode {
+    max-width: 100% !important;
+    overflow-x: auto;
+  }
+
+  /* Catalog Books Grid: 2 compact columns with smaller gap */
+  .catalog-books-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Dashboard Showcase: 2 columns */
+  .dashboard-showcase-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Table cells padding compact */
+  th, td {
+    padding-left: 0.75rem !important;
+    padding-right: 0.75rem !important;
+    padding-top: 0.625rem !important;
+    padding-bottom: 0.625rem !important;
+  }
+
+  /* Auth page container */
+  .auth-card-container {
+    padding: 1.25rem !important;
+    border-radius: 1.5rem !important;
+  }
+}
+
+/* --------------------------------------------------------------------------
+   7. Breakpoint: <= 380px
+   Ultra-Compact Phones (iPhone SE 1st/2nd Gen, Galaxy Fold outer screen, etc.)
+   -------------------------------------------------------------------------- */
+@media only screen and (max-width: 380px) {
+  /* Extra compact container padding so no side cutoff */
+  .max-w-7xl, .max-w-6xl, body, main {
+    padding-left: 0.5rem !important;
+    padding-right: 0.5rem !important;
+  }
+
+  /* Catalog Books Grid: 1 column so cards never get crushed or cut off */
+  .catalog-books-grid {
+    grid-template-columns: 1fr !important;
+    gap: 1rem !important;
+  }
+
+  /* Dashboard Showcase: 1 column */
+  .dashboard-showcase-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.875rem !important;
+  }
+
+  /* Dashboard Metrics: 1 column */
+  .dashboard-metrics-grid {
+    grid-template-columns: 1fr !important;
+    gap: 0.75rem !important;
+  }
+
+  /* Hero metric counters */
+  .hero-metrics-grid {
+    grid-template-columns: repeat(2, minmax(0, 1fr)) !important;
+    gap: 0.5rem !important;
+  }
+
+  .hero-metric-value {
+    font-size: 1.35rem !important;
+  }
+
+  .hero-metric-label {
+    font-size: 0.625rem !important;
+  }
+
+  /* Brand text: truncate secondary part */
+  .home-brand-logo-text span:last-child {
+    display: none !important;
+  }
+
+  /* Dialog modal: edge-to-edge compact */
+  .modal-dialog-responsive {
+    max-width: 96vw !important;
+    padding: 0.75rem !important;
+    margin: 0.25rem !important;
+    border-radius: 1.25rem !important;
+  }
+
+  /* Receipt Barcode scale */
+  .receipt-slip-barcode {
+    transform: scale(0.85);
+    transform-origin: center;
+  }
+
+  /* Buttons font-size and padding */
+  .btn-responsive {
+    padding-left: 0.625rem !important;
+    padding-right: 0.625rem !important;
+    font-size: 0.75rem !important;
+  }
+}

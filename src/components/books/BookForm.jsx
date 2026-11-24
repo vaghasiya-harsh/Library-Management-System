@@ -102,7 +102,7 @@ const BookForm = ({ initialValues, onSubmit, submitLabel }) => {
         </div>
       )}
 
-      <div className="grid grid-cols-1 gap-5 md:grid-cols-2">
+      <div className="grid grid-cols-1 gap-5 md:grid-cols-2 form-grid-2col">
         {/* Title */}
         <div className="md:col-span-2">
           <label htmlFor="title" className="mb-1.5 block text-xs font-bold text-slate-700 dark:text-slate-300">
@@ -259,7 +259,7 @@ const BookForm = ({ initialValues, onSubmit, submitLabel }) => {
       </div>
 
       {/* Action Buttons */}
-      <div className="flex flex-wrap items-center justify-end gap-3 pt-4 border-t border-slate-100 dark:border-slate-800">
+      <div className="flex flex-wrap items-center justify-end gap-2.5 sm:gap-3 pt-4 border-t border-slate-100 dark:border-slate-800 modal-action-buttons">
         <button
           type="button"
           onClick={() => navigate("/books")}

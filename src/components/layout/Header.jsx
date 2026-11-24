@@ -35,7 +35,7 @@ const Header = ({ onMenuClick }) => {
             type="button"
             onClick={onMenuClick}
             aria-label="Open Sidebar Menu"
-            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-slate-200/80 bg-slate-50 text-slate-700 shadow-2xs transition hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-600 dark:border-slate-800 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-indigo-500/40 dark:hover:bg-indigo-950/40 dark:hover:text-cyan-300 lg:hidden"
+            className="flex h-10 w-10 shrink-0 items-center justify-center rounded-xl border border-slate-200/80 bg-slate-50 text-slate-700 shadow-2xs transition hover:border-indigo-300 hover:bg-indigo-50 hover:text-indigo-600 dark:border-slate-800 dark:bg-slate-800/80 dark:text-slate-200 dark:hover:border-indigo-500/40 dark:hover:bg-indigo-950/40 dark:hover:text-cyan-300 lg:hidden admin-header-menu-btn"
           >
             <Menu className="h-5 w-5" />
           </button>

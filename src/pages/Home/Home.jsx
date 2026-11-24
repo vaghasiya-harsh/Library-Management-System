@@ -269,9 +269,9 @@ const Home = () => {
           </div>
 
           {/* Secondary Filters & Sort */}
-          <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-100 dark:border-slate-800/80">
+          <div className="flex flex-wrap items-center justify-between gap-3 pt-3 border-t border-slate-100 dark:border-slate-800/80 catalog-filter-controls">
             {/* Availability pills */}
-            <div className="flex items-center gap-2">
+            <div className="flex items-center gap-2 flex-wrap">
               <span className="text-xs font-bold text-slate-500 dark:text-slate-400 hidden sm:inline">Status:</span>
               {["All", "Available", "Unavailable"].map((status) => {
                 const isActive = availability === status;
@@ -296,9 +296,9 @@ const Home = () => {
             </div>
 
             {/* Sort by dropdown */}
-            <div className="flex items-center gap-2 ml-auto">
-              <ArrowUpDown className="h-3.5 w-3.5 text-indigo-500" />
-              <label htmlFor="home-sort" className="text-xs font-bold text-slate-500 dark:text-slate-400">
+            <div className="flex items-center gap-2 ml-auto catalog-sort-wrapper">
+              <ArrowUpDown className="h-3.5 w-3.5 text-indigo-500 shrink-0" />
+              <label htmlFor="home-sort" className="text-xs font-bold text-slate-500 dark:text-slate-400 shrink-0">
                 Sort:
               </label>
               <select
@@ -342,7 +342,7 @@ const Home = () => {
             </button>
           </div>
         ) : (
-          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4">
+          <div className="grid grid-cols-1 gap-6 sm:grid-cols-2 md:grid-cols-3 lg:grid-cols-4 catalog-books-grid">
             {paginatedBooks.map((book) => (
               <BookCard
                 key={book.id}

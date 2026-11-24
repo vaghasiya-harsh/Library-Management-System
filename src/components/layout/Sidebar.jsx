@@ -61,8 +61,8 @@ const Sidebar = ({ isOpen, onClose }) => {
       )}
 
       <aside
-        className={`fixed top-0 bottom-0 left-0 z-40 flex w-68 flex-col border-r transition-transform duration-300 lg:translate-x-0 ${
-          isOpen ? "translate-x-0" : "-translate-x-full"
+        className={`fixed top-0 bottom-0 left-0 z-40 flex w-68 flex-col border-r transition-transform duration-300 lg:translate-x-0 admin-sidebar ${
+          isOpen ? "translate-x-0 sidebar-open" : "-translate-x-full"
         } ${
           isDark
             ? "border-slate-800/80 bg-[#080d1a]/95 backdrop-blur-xl text-white shadow-xl"

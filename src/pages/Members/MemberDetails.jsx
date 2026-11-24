@@ -206,8 +206,8 @@ const MemberDetails = () => {
             No loans have been recorded for this member yet.
           </div>
         ) : (
-          <div className="overflow-x-auto">
-            <table className="w-full text-left text-sm">
+          <div className="overflow-x-auto responsive-table-container">
+            <table className="w-full text-left text-sm responsive-table">
               <thead className="bg-slate-50/80 text-[11px] font-bold uppercase tracking-wider text-slate-500 dark:bg-slate-800/50 dark:text-slate-400">
                 <tr>
                   <th className="px-6 py-4">Transaction ID</th>

@@ -41,7 +41,7 @@ const BookQuickViewModal = ({ book, onClose, onBorrow }) => {
         if (e.target === e.currentTarget) onClose();
       }}
     >
-      <div className="relative w-full max-w-2xl overflow-hidden rounded-3xl border border-slate-200/90 bg-white/95 p-1 shadow-2xl backdrop-blur-xl transition-all duration-300 dark:border-slate-800 dark:bg-slate-900/95 sm:p-2">
+      <div className="relative w-full max-w-2xl overflow-hidden rounded-3xl border border-slate-200/90 bg-white/95 p-1 shadow-2xl backdrop-blur-xl transition-all duration-300 dark:border-slate-800 dark:bg-slate-900/95 sm:p-2 modal-dialog-responsive">
         {/* Ambient Top Glow */}
         <div className="pointer-events-none absolute -top-24 -left-24 h-48 w-48 rounded-full bg-indigo-500/15 blur-3xl" />
         <div className="pointer-events-none absolute -bottom-24 -right-24 h-48 w-48 rounded-full bg-cyan-500/15 blur-3xl" />
@@ -56,7 +56,7 @@ const BookQuickViewModal = ({ book, onClose, onBorrow }) => {
           <X className="h-5 w-5" />
         </button>
 
-        <div className="relative z-10 grid grid-cols-1 md:grid-cols-5 p-6 md:p-8 gap-6 md:gap-8">
+        <div className="relative z-10 grid grid-cols-1 md:grid-cols-5 p-5 sm:p-6 md:p-8 gap-6 md:gap-8 modal-grid-responsive">
           {/* Cover Column */}
           <div className="md:col-span-2 flex flex-col items-center">
             <div className="relative aspect-3/4 w-full max-w-[210px] overflow-hidden rounded-2xl shadow-xl border border-slate-200/80 dark:border-slate-800 group">
@@ -156,7 +156,7 @@ const BookQuickViewModal = ({ book, onClose, onBorrow }) => {
             </div>
 
             {/* Bottom Actions */}
-            <div className="mt-6 pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex items-center gap-3">
+            <div className="mt-6 pt-4 border-t border-slate-200/80 dark:border-slate-800/80 flex flex-wrap items-center gap-2.5 sm:gap-3 modal-action-buttons">
               <Link
                 to={`/books/${book.id}`}
                 onClick={onClose}

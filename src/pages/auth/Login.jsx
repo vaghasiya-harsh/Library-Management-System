@@ -140,7 +140,7 @@ function Login() {
 
       <div className="w-full max-w-lg">
         {/* Main Card */}
-        <div className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white/95 p-6 sm:p-9 shadow-2xl backdrop-blur-2xl dark:border-indigo-500/25 dark:bg-[#070b18]/95 dark:shadow-2xl dark:shadow-indigo-950/80 transition-all duration-300">
+        <div className="relative overflow-hidden rounded-3xl border border-slate-200/90 bg-white/95 p-5 sm:p-9 shadow-2xl backdrop-blur-2xl dark:border-indigo-500/25 dark:bg-[#070b18]/95 dark:shadow-2xl dark:shadow-indigo-950/80 transition-all duration-300 auth-card-container">
           {/* Subtle Top Ambient Aurora Glow Line */}
           <div className="pointer-events-none absolute top-0 left-8 right-8 h-px bg-gradient-to-r from-transparent via-indigo-500/60 dark:via-cyan-400/60 to-transparent" />
 
