@@ -1,20 +1,179 @@
-<<<<<<< HEAD
-# React + Vite
+# 📚 Lumina Library – Library Management System
 
-This template provides a minimal setup to get React working in Vite with HMR and some ESLint rules.
+A modern and responsive **Library Management System** built using React.js. This application helps administrators manage books, members, and library transactions efficiently through a clean and user-friendly dashboard.
 
-Currently, two official plugins are available:
+The system provides features for managing book records, tracking issued and returned books, monitoring overdue books, and maintaining library data using Browser LocalStorage.
 
-- [@vitejs/plugin-react](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react) uses [Oxc](https://oxc.rs)
-- [@vitejs/plugin-react-swc](https://github.com/vitejs/vite-plugin-react/blob/main/packages/plugin-react-swc) uses [SWC](https://swc.rs/)
+## 🌐 Live Demo
 
-## React Compiler
+🔗 **Live Website:** https://library-management-system-xi-gules-35.vercel.app/
 
-The React Compiler is not enabled on this template because of its impact on dev & build performances. To add it, see [this documentation](https://react.dev/learn/react-compiler/installation).
+## ✨ Features
 
-## Expanding the ESLint configuration
+### 📊 Dashboard
+- Overview of total books and members.
+- Track currently issued books.
+- Monitor available books.
+- Display overdue books.
+- View recently issued books.
 
-If you are developing a production application, we recommend using TypeScript with type-aware lint rules enabled. Check out the [TS template](https://github.com/vitejs/vite/tree/main/packages/create-vite/template-react-ts) for information on how to integrate TypeScript and [`typescript-eslint`](https://typescript-eslint.io) in your project.
-=======
-# Library-Management-System
->>>>>>> 2eb771fb22067e473ae6dfe99ba08b146c5d6755
+### 📚 Book Management
+- Add new books.
+- Edit existing book details.
+- Delete books.
+- View detailed book information.
+- Search and manage book records.
+
+### 👥 Member Management
+- Add new library members.
+- Update member information.
+- Delete member records.
+- View individual member details.
+- Manage member information efficiently.
+
+### 🔄 Transaction Management
+- Issue books to library members.
+- Return issued books.
+- Track issue and return records.
+- Monitor overdue transactions.
+- Maintain transaction history.
+
+### ⚡ Additional Features
+- Responsive user interface.
+- Data persistence using LocalStorage.
+- Search and filtering functionality.
+- Reusable React components.
+- React Router navigation.
+- Dark mode support.
+- Confirmation and alert modals.
+- CSV export for transaction records.
+
+## 🛠️ Tech Stack
+
+| Technology | Usage |
+|---|---|
+| React.js | Building user interfaces |
+| JavaScript (ES6+) | Application logic |
+| Vite | Development environment and build tool |
+| React Router | Client-side routing |
+| Tailwind CSS | Styling and responsive design |
+| Browser LocalStorage | Data persistence |
+| HTML5 | Application structure |
+| Git & GitHub | Version control |
+
+## 📂 Project Structure
+
+```text
+library-management-system/
+│
+├── public/
+│
+├── src/
+│   ├── assets/
+│   │
+│   ├── components/
+│   │   ├── common/
+│   │   └── layout/
+│   │
+│   ├── context/
+│   │
+│   ├── hooks/
+│   │
+│   ├── pages/
+│   │   ├── Dashboard.jsx
+│   │   ├── Books.jsx
+│   │   ├── BookDetails.jsx
+│   │   ├── Members.jsx
+│   │   ├── MemberDetails.jsx
+│   │   └── Transactions.jsx
+│   │
+│   ├── services/
+│   │
+│   ├── utils/
+│   │
+│   ├── App.jsx
+│   ├── main.jsx
+│   └── index.css
+│
+├── index.html
+├── package.json
+└── README.md
+```
+
+## 🚀 Getting Started
+
+Follow these steps to run the project on your local machine.
+
+### 1. Clone the Repository
+
+```bash
+git clone YOUR_GITHUB_REPOSITORY_URL
+```
+
+### 2. Navigate to Project Directory
+
+```bash
+cd Library-Management-System
+```
+
+### 3. Install Dependencies
+
+```bash
+npm install
+```
+
+### 4. Start Development Server
+
+```bash
+npm run dev
+```
+
+### 5. Open in Browser
+
+Visit the following URL:
+
+```text
+http://localhost:5173
+```
+
+## 💾 Data Management
+
+This project uses Browser LocalStorage to store and manage application data.
+
+- Book records are stored locally.
+- Member information is maintained in LocalStorage.
+- Issue and return transactions are tracked.
+- Data remains available after refreshing the browser.
+
+**Note:** Data is stored in the user's browser and is not synchronized between different devices or users.
+
+## 🎯 Project Objectives
+
+- Understand React.js fundamentals and component-based architecture.
+- Learn state management using React Hooks and Context API.
+- Implement CRUD operations.
+- Understand React Router and dynamic routing.
+- Work with Browser LocalStorage for data persistence.
+- Build responsive dashboards using Tailwind CSS.
+- Develop a practical real-world management application.
+
+## 🚀 Deployment
+
+This project is deployed using **Vercel**.
+
+🔗 **Live Project:** https://library-management-system-xi-gules-35.vercel.app/
+
+## 👨‍💻 Developer
+
+**Harsh Vaghasiya**
+
+Frontend Developer | React.js | Next.js
+
+- GitHub: https://github.com/vaghasiya-harsh
+- LinkedIn: https://linkedin.com/in/harsh-vaghasiya-0ba663360/
+
+---
+
+⭐ If you find this project useful, don't forget to give it a star!
+
+**Built with ❤️ using React.js and Tailwind CSS.**
