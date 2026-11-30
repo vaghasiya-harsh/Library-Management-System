@@ -107,7 +107,7 @@ Follow these steps to run the project on your local machine.
 ### 1. Clone the Repository
 
 ```bash
-git clone YOUR_GITHUB_REPOSITORY_URL
+git clone https://github.com/vaghasiya-harsh/Library-Management-System.git
 ```
 
 ### 2. Navigate to Project Directory
